@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.binacity.com/">Binacity</a> ·
   <a href="https://github.com/hadikhanian?tab=repositories">Repositories</a> ·
-  <a href="https://www.linkedin.com/company/binacity/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/hadi-khanian-432b3758/">LinkedIn</a>
 </p>
 
 ---
