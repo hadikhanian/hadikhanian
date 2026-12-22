@@ -34,8 +34,9 @@ At **Binacity**, I design and ship the **Bina AI Storefront Assistant** and the 
 ### Skills
 
 - **AI and assistants:** LLM applications, retrieval-augmented generation, tool calling, multi-provider routing, voice and realtime channels, usage metering.
-- **Backend and platform:** PHP, Laravel, Rust, modular architecture, PostgreSQL, Redis, queues, Octane/FrankenPHP, CI/CD.
+- **Backend and platform:** PHP, Laravel, Rust, modular architecture, PostgreSQL, Redis, queues, Octane/FrankenPHP.
 - **Frontend and mobile:** Vue 3, Inertia, TypeScript, Flutter, Dart.
+- **DevOps and security:** Linux, Docker, CI/CD, server operations, infrastructure hardening, application security, and supply-chain review.
 - **Media and growth:** video production, media pipelines, SEO, digital marketing, content strategy, and growth operations.
 
 ---
