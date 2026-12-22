@@ -1,46 +1,68 @@
-<h1 align="center">Hadi Khanian</h1>
-
 <p align="center">
-  <strong>AI Commerce &amp; Platform Engineer</strong><br/>
-  Laravel · Rust · Vue/Inertia · LLM systems
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img src="./assets/hero-light.svg" alt="Hadi Khanian — AI commerce and platform engineer" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://www.binacity.com/">Binacity</a> ·
-  <a href="https://github.com/hadikhanian?tab=repositories">Repositories</a> ·
-  <a href="https://www.linkedin.com/in/hadi-khanian-432b3758/">LinkedIn</a>
+  <img src="https://img.shields.io/badge/Currently-Bina_AI_Storefront_Assistant-0E7490?style=flat-square" alt="Currently building the Bina AI Storefront Assistant">
 </p>
 
+<p align="center">
+  <strong>AI commerce &amp; platform engineer</strong> · Laravel · Rust · Vue/Inertia · LLM systems
+</p>
+
+I build the **Bina AI Storefront Assistant** and the platform behind it: a Persian-first assistant that turns catalog data into grounded answers, product discovery, and real store actions.
+
+### What I build
+
+**AI assistant** — production LLM systems for commerce: retrieval, tool calling, conversation state, voice, human handoff, and usage metering.
+
+**Platform** — modular Laravel and Rust, including [`laravel-rust-modules`](https://github.com/hadikhanian/laravel-rust-modules) on crates.io: typed providers, runtime modules, ERP and payments, PostgreSQL, queues, SSR, and CI/CD.
+
+**Growth** — technical SEO, content systems, video and media pipelines that compound with the product.
+
+### Stack
+
+<p><strong>AI systems</strong><br/>
+<img src="https://img.shields.io/badge/LLM-0E7490?style=flat-square" alt="LLM systems">
+<img src="https://img.shields.io/badge/RAG-0E7490?style=flat-square" alt="Retrieval-augmented generation">
+<img src="https://img.shields.io/badge/Tool_calling-0E7490?style=flat-square" alt="Tool calling"></p>
+
+<p><strong>Platform</strong><br/>
+<img src="https://img.shields.io/badge/Laravel-0B1220?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
+<img src="https://img.shields.io/badge/Rust-0B1220?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/Redis-0B1220?style=flat-square&logo=redis&logoColor=white" alt="Redis"></p>
+
+<p><strong>Frontend and mobile</strong><br/>
+<img src="https://img.shields.io/badge/Vue_3-0B1220?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3">
+<img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Flutter-0B1220?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+<img src="https://img.shields.io/badge/Dart-0B1220?style=flat-square&logo=dart&logoColor=white" alt="Dart"></p>
+
+<p><strong>DevOps and security</strong><br/>
+<img src="https://img.shields.io/badge/Docker-0B1220?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/CI_CD-0B1220?style=flat-square" alt="CI/CD">
+<img src="https://img.shields.io/badge/Security-0B1220?style=flat-square" alt="Security"></p>
+
+<p><strong>Growth</strong><br/>
+<img src="https://img.shields.io/badge/SEO-B45309?style=flat-square" alt="SEO">
+<img src="https://img.shields.io/badge/Marketing-B45309?style=flat-square" alt="Marketing">
+<img src="https://img.shields.io/badge/Video-B45309?style=flat-square" alt="Video production"></p>
+
+### How I work
+
+- Ground AI in real data and measurable outcomes, not demos.
+- Keep the frontend contract fixed while the backend changes underneath.
+- Ship the vertical slice, then harden it for production.
+
 ---
 
-I build production systems where AI meets real commerce operations.
-
-At **Binacity**, I design and ship the **Bina AI Storefront Assistant** and the modular platform behind it: a Persian-first assistant that understands catalog data, answers customer questions, guides product discovery, and connects to live store operations through grounded retrieval and tool calling.
-
-### AI and assistant engineering
-
-- Production LLM assistant for e-commerce: retrieval-grounded answers, tool calling, conversation state, and human handoff.
-- Multi-provider model routing with usage metering and per-project isolation.
-- Voice and realtime channels, admin copilots, and operational controls around AI usage.
-- Persian-first product design: RTL, typography, locale-aware retrieval, and natural Persian responses.
-
-### Platform engineering
-
-- Modular Laravel platform for commerce, ERP, payments, SMS, analytics, and multi-project delivery.
-- [`laravel-rust-modules`](https://github.com/hadikhanian/laravel-rust-modules): a compiled-module runtime for Laravel for Rust. Typed providers, `modules_statuses.json`, priority registration, seeders, CLI, and runtime enable/disable. Published on crates.io.
-- Rust migration work behind a fixed Inertia/Vue contract, with PostgreSQL, Redis, queues, Octane/FrankenPHP, SSR, and CI/CD.
-- RTL and Persian developer tooling across terminals, chat, and web interfaces.
-
-### Skills
-
-- **AI and assistants:** LLM applications, retrieval-augmented generation, tool calling, multi-provider routing, voice and realtime channels, usage metering.
-- **Backend and platform:** PHP, Laravel, Rust, modular architecture, PostgreSQL, Redis, queues, Octane/FrankenPHP.
-- **Frontend and mobile:** Vue 3, Inertia, TypeScript, Flutter, Dart.
-- **DevOps and security:** Linux, Docker, CI/CD, server operations, infrastructure hardening, application security, and supply-chain review.
-- **Media and growth:** video production, media pipelines, SEO, digital marketing, content strategy, and growth operations.
-
----
-
-Currently building the next generation of Bina's AI commerce stack: the assistant, its retrieval and tooling layer, and the Rust migration path for the platform behind it.
-
-Open to conversations about AI commerce, Laravel/Rust platform engineering, Persian/RTL developer tools, and growth systems.
+<p align="center">
+  <a href="https://www.binacity.com/"><img src="https://img.shields.io/badge/Binacity-0B1220?style=for-the-badge" alt="Binacity"></a>
+  <a href="https://www.linkedin.com/in/hadi-khanian-432b3758/"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/hadikhanian"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
