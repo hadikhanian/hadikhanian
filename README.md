@@ -31,24 +31,15 @@ At **Binacity**, I design and ship the **Bina AI Storefront Assistant** and the 
 - Rust migration work behind a fixed Inertia/Vue contract, with PostgreSQL, Redis, queues, Octane/FrankenPHP, SSR, and CI/CD.
 - RTL and Persian developer tooling across terminals, chat, and web interfaces.
 
-### Selected public work
+### Skills
 
-| Project | What it is |
-|---|---|
-| [`laravel-rust-modules`](https://github.com/hadikhanian/laravel-rust-modules) | Modular kernel for Laravel for Rust: compiled modules, runtime activation, providers, seeders, CLI |
-| [`RtlTerminal`](https://github.com/hadikhanian/RtlTerminal) | Windows terminal with Persian, Arabic, and RTL support for CMD, PowerShell, and WSL |
-| [`mattermost-rtl`](https://github.com/hadikhanian/mattermost-rtl) | RTL and Telegram-style interface for Mattermost |
-| [`smsir`](https://github.com/hadikhanian/smsir) | SMS.ir integration for Laravel |
-| [`seotools`](https://github.com/hadikhanian/seotools) | SEO tooling for Laravel applications |
-| [`bina-woocommerce-payment`](https://github.com/hadikhanian/bina-woocommerce-payment) | WooCommerce payment gateway integration |
-| [`Saman-Kish-Central-PCPOS`](https://github.com/hadikhanian/Saman-Kish-Central-PCPOS) | Web-to-POS integration for Saman Kish central PCPOS devices |
-
-### Stack
-
-`PHP` · `Laravel` · `Rust` · `Vue 3` · `Inertia` · `TypeScript` · `PostgreSQL` · `Redis` · `Docker` · `GitHub Actions` · `GitLab CI`
+- **AI and assistants:** LLM applications, retrieval-augmented generation, tool calling, multi-provider routing, voice and realtime channels, usage metering.
+- **Backend and platform:** PHP, Laravel, Rust, modular architecture, PostgreSQL, Redis, queues, Octane/FrankenPHP, CI/CD.
+- **Frontend and mobile:** Vue 3, Inertia, TypeScript, Flutter, Dart.
+- **Media and growth:** video production, media pipelines, SEO, digital marketing, content strategy, and growth operations.
 
 ---
 
 Currently building the next generation of Bina's AI commerce stack: the assistant, its retrieval and tooling layer, and the Rust migration path for the platform behind it.
 
-Open to conversations about AI commerce, Laravel/Rust platform engineering, and Persian/RTL developer tools.
+Open to conversations about AI commerce, Laravel/Rust platform engineering, Persian/RTL developer tools, and growth systems.
