@@ -46,4 +46,4 @@ The core production stack is PHP, Laravel, Vue/Inertia, PostgreSQL, Redis, Linux
 ---
 
 **Contact**  
-[Bina Business Development Consultants](https://www.binacity.com/) · [LinkedIn](https://www.linkedin.com/in/hadikhanian/) · [GitHub](https://github.com/hadikhanian)
+[Bina Business Development Consultants](https://www.binacity.com/) · [LinkedIn](https://www.linkedin.com/in/hadikhanian/)
