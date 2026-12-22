@@ -6,43 +6,53 @@
   </picture>
 </p>
 
-Hi, I'm **Hadi Khanian** — an AI commerce and platform engineer. I design and ship the **Bina Intelligence Engine (IE)**, a production AI copilot and advisor for commerce.
+Hi, I'm **Hadi Khanian** — I build commerce systems and the assistant that runs inside them. My work sits where engineering meets the P&L: the point of the code is that something sells better, costs less, or stops wasting someone's day.
 
-Most AI commerce products stop at a chat box. IE is built as a layer across the whole business: it reads live catalog, order, and operational data; reasons over customer intent; recommends the next best action; and calls real tools to get work done. It serves customers on the storefront, supports the team behind the counter, and gives the business an advisor that understands what is actually happening.
+Nineteen years at the company behind **Binacity**, from assembling servers and running Linux boxes, through an LMS, Joomla and WordPress (70+ plugins in PHP), to the last four years building the platform our commerce projects run on. That long arc is why I read a sales conversation and a query plan with the same reflexes.
+
+### What I actually optimise for
+
+- **Revenue, not demos** — conversion on the storefront, basket recovery, retention in the customer club, margin per order. A feature that does not move one of those numbers is decoration.
+- **Hours back for the team** — the counter staff, the accountant, the marketer. The best automation is the one nobody has to think about.
+- **Cost that holds at volume** — metered AI usage, queries that were measured, queues that drain, servers that do not page anyone at 3am.
 
 ### The Bina Intelligence Engine
 
-IE is a multi-surface system, not a single storefront widget:
+One assistant, several jobs, all in production:
 
-- **Storefront copilot** — product discovery, comparisons, availability, cart and order guidance, and natural Persian conversations grounded in the live catalog.
-- **Operations copilot** — answers from orders, customers, inventory, and internal knowledge; retrieves the right context and takes action through tools instead of returning generic text.
-- **Commerce advisor** — turns customer intent and catalog signals into recommendations, next-best actions, and human handoff when the conversation needs a person.
-- **AI platform layer** — retrieval-augmented generation, tool calling, conversation state, voice and realtime channels, multi-provider model routing, usage metering, and per-project isolation.
-- **Persian-first engineering** — RTL, typography, locale-aware retrieval, and responses that sound natural in Persian instead of translated.
+- **Storefront copilot** — product discovery, comparison, availability, cart and order guidance, in natural Persian grounded in the live catalog.
+- **Accounting and ERP assistant** — connected to the cloud accounting system and the ERP, answering from real ledgers and documents instead of guessing.
+- **Customer club (CMP)** — segmentation, loyalty mechanics and intelligent discounts that respond to what a customer actually does.
+- **Operations copilot** — orders, customers, inventory and internal knowledge, with tools that act rather than chat.
+- **Platform layer** — retrieval over live data, tool calling, conversation state, voice and realtime channels, multi-provider routing, usage metering, per-project isolation.
+- **Persian-first** — RTL, typography, locale-aware retrieval, answers that read as Persian rather than translated.
 
-The hard part is not adding an LLM to a page. It is making the assistant grounded, useful, safe to operate, and affordable at production volume. That is the work I care about.
+The hard part is not adding an LLM to a page. It is making the assistant grounded, useful, safe to operate and affordable at production volume.
 
-### Platform engineering
+### The platform underneath
 
-The assistant sits on a modular commerce platform I build and maintain:
+- A modular Laravel core — event bus, admin framework, per-project configuration — behind a fixed Inertia/Vue contract, so the product evolves without rewriting the frontend.
+- Commerce, ERP, payment, SMS and analytics integrations; PostgreSQL, Redis, queues, Octane/FrankenPHP, SSR, CI/CD.
+- The platform is moving onto Rust, one piece at a time, with parity tests against existing behaviour before anything moves.
+- Security and operations as product features: Linux, Docker, hardening, supply-chain review, release automation.
 
-- Laravel and Rust services behind a fixed Inertia/Vue contract, so the product can evolve without rewriting the frontend.
-- [`laravel-rust-modules`](https://github.com/hadikhanian/laravel-rust-modules) — a compiled-module runtime for Laravel for Rust, with typed providers, `modules_statuses.json`, priority registration, seeders, CLI, and runtime enable/disable. Published on crates.io.
-- Commerce, ERP, payment, SMS, and analytics integrations; PostgreSQL, Redis, queues, Octane/FrankenPHP, SSR, and CI/CD.
-- Security and operations as part of the product: Linux, Docker, server hardening, application security, supply-chain review, and release automation.
+### The modules, and what they are for
+
+Accounting and ERP bridges, customer club and loyalty, coupons and intelligent discounting, inventory and shared stock, shipping rules, ticketing, CMS and SEO tooling. Each one exists because a business process was costing someone money or time — not because a framework made it easy.
 
 ### Growth and media
 
-I also work on the growth side of the same system: technical SEO, content architecture, video and media pipelines, and marketing operations. The point is not to run disconnected campaigns; it is to make the product, the content, and the assistant reinforce each other.
+SEO, content architecture, video and media pipelines, marketing operations — not as a separate campaign, but so the product, the content and the assistant reinforce each other.
 
 ### How I work
 
 - Ground AI in real data and measurable outcomes, not demos.
 - Keep the frontend contract fixed while the backend changes underneath.
-- Treat retrieval, tool use, cost, and safety as product features, not afterthoughts.
+- Treat retrieval, tool use, cost and safety as product features, not afterthoughts.
 - Ship the vertical slice, then harden it for production.
+- Sit in the sales and marketing conversation; the real requirement is usually there, not in the ticket.
 
 ---
 
 **Contact**  
-[Binacity](https://www.binacity.com/) · [LinkedIn](https://www.linkedin.com/in/hadi-khanian-432b3758/) · [GitHub](https://github.com/hadikhanian)
+[Binacity](https://www.binacity.com/) · [LinkedIn](https://www.linkedin.com/in/hadikhanian/) · [GitHub](https://github.com/hadikhanian)
