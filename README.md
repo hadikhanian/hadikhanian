@@ -6,63 +6,43 @@
   </picture>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Currently-Bina_AI_Storefront_Assistant-0E7490?style=flat-square" alt="Currently building the Bina AI Storefront Assistant">
-</p>
+Hi, I'm **Hadi Khanian** — an AI commerce and platform engineer. I design and ship the **Bina Intelligence Engine (IE)**, a production AI copilot and advisor for commerce.
 
-<p align="center">
-  <strong>AI commerce &amp; platform engineer</strong> · Laravel · Rust · Vue/Inertia · LLM systems
-</p>
+Most AI commerce products stop at a chat box. IE is built as a layer across the whole business: it reads live catalog, order, and operational data; reasons over customer intent; recommends the next best action; and calls real tools to get work done. It serves customers on the storefront, supports the team behind the counter, and gives the business an advisor that understands what is actually happening.
 
-I build the **Bina AI Storefront Assistant** and the platform behind it: a Persian-first assistant that turns catalog data into grounded answers, product discovery, and real store actions.
+### The Bina Intelligence Engine
 
-### What I build
+IE is a multi-surface system, not a single storefront widget:
 
-**AI assistant** — production LLM systems for commerce: retrieval, tool calling, conversation state, voice, human handoff, and usage metering.
+- **Storefront copilot** — product discovery, comparisons, availability, cart and order guidance, and natural Persian conversations grounded in the live catalog.
+- **Operations copilot** — answers from orders, customers, inventory, and internal knowledge; retrieves the right context and takes action through tools instead of returning generic text.
+- **Commerce advisor** — turns customer intent and catalog signals into recommendations, next-best actions, and human handoff when the conversation needs a person.
+- **AI platform layer** — retrieval-augmented generation, tool calling, conversation state, voice and realtime channels, multi-provider model routing, usage metering, and per-project isolation.
+- **Persian-first engineering** — RTL, typography, locale-aware retrieval, and responses that sound natural in Persian instead of translated.
 
-**Platform** — modular Laravel and Rust, including [`laravel-rust-modules`](https://github.com/hadikhanian/laravel-rust-modules) on crates.io: typed providers, runtime modules, ERP and payments, PostgreSQL, queues, SSR, and CI/CD.
+The hard part is not adding an LLM to a page. It is making the assistant grounded, useful, safe to operate, and affordable at production volume. That is the work I care about.
 
-**Growth** — technical SEO, content systems, video and media pipelines that compound with the product.
+### Platform engineering
 
-### Stack
+The assistant sits on a modular commerce platform I build and maintain:
 
-<p><strong>AI systems</strong><br/>
-<img src="https://img.shields.io/badge/LLM-0E7490?style=flat-square" alt="LLM systems">
-<img src="https://img.shields.io/badge/RAG-0E7490?style=flat-square" alt="Retrieval-augmented generation">
-<img src="https://img.shields.io/badge/Tool_calling-0E7490?style=flat-square" alt="Tool calling"></p>
+- Laravel and Rust services behind a fixed Inertia/Vue contract, so the product can evolve without rewriting the frontend.
+- [`laravel-rust-modules`](https://github.com/hadikhanian/laravel-rust-modules) — a compiled-module runtime for Laravel for Rust, with typed providers, `modules_statuses.json`, priority registration, seeders, CLI, and runtime enable/disable. Published on crates.io.
+- Commerce, ERP, payment, SMS, and analytics integrations; PostgreSQL, Redis, queues, Octane/FrankenPHP, SSR, and CI/CD.
+- Security and operations as part of the product: Linux, Docker, server hardening, application security, supply-chain review, and release automation.
 
-<p><strong>Platform</strong><br/>
-<img src="https://img.shields.io/badge/Laravel-0B1220?style=flat-square&logo=laravel&logoColor=white" alt="Laravel">
-<img src="https://img.shields.io/badge/Rust-0B1220?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-<img src="https://img.shields.io/badge/PostgreSQL-0B1220?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Redis-0B1220?style=flat-square&logo=redis&logoColor=white" alt="Redis"></p>
+### Growth and media
 
-<p><strong>Frontend and mobile</strong><br/>
-<img src="https://img.shields.io/badge/Vue_3-0B1220?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3">
-<img src="https://img.shields.io/badge/TypeScript-0B1220?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Flutter-0B1220?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
-<img src="https://img.shields.io/badge/Dart-0B1220?style=flat-square&logo=dart&logoColor=white" alt="Dart"></p>
-
-<p><strong>DevOps and security</strong><br/>
-<img src="https://img.shields.io/badge/Docker-0B1220?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/CI_CD-0B1220?style=flat-square" alt="CI/CD">
-<img src="https://img.shields.io/badge/Security-0B1220?style=flat-square" alt="Security"></p>
-
-<p><strong>Growth</strong><br/>
-<img src="https://img.shields.io/badge/SEO-B45309?style=flat-square" alt="SEO">
-<img src="https://img.shields.io/badge/Marketing-B45309?style=flat-square" alt="Marketing">
-<img src="https://img.shields.io/badge/Video-B45309?style=flat-square" alt="Video production"></p>
+I also work on the growth side of the same system: technical SEO, content architecture, video and media pipelines, and marketing operations. The point is not to run disconnected campaigns; it is to make the product, the content, and the assistant reinforce each other.
 
 ### How I work
 
 - Ground AI in real data and measurable outcomes, not demos.
 - Keep the frontend contract fixed while the backend changes underneath.
+- Treat retrieval, tool use, cost, and safety as product features, not afterthoughts.
 - Ship the vertical slice, then harden it for production.
 
 ---
 
-<p align="center">
-  <a href="https://www.binacity.com/"><img src="https://img.shields.io/badge/Binacity-0B1220?style=for-the-badge" alt="Binacity"></a>
-  <a href="https://www.linkedin.com/in/hadi-khanian-432b3758/"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/hadikhanian"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-</p>
+**Contact**  
+[Binacity](https://www.binacity.com/) · [LinkedIn](https://www.linkedin.com/in/hadi-khanian-432b3758/) · [GitHub](https://github.com/hadikhanian)
