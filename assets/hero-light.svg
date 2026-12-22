@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">Hadi Khanian — AI commerce and platform engineer</title>
-  <desc id="desc">A light banner with a network diagram for the Bina AI Storefront Assistant.</desc>
+  <desc id="desc">A light banner with a network diagram for the Bina Intelligence Engine.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#F8FAFC"/>
@@ -69,7 +69,7 @@
   <text x="82" y="190" class="role">AI commerce and platform engineer</text>
   <text x="82" y="224" class="tech">Laravel · Rust · Vue/Inertia · LLM systems</text>
   <circle cx="86" cy="256" r="4" fill="#059669"/>
-  <text x="100" y="260" class="note">Tehran · building the Bina AI Storefront Assistant</text>
+  <text x="100" y="260" class="note">Tehran · building the Bina Intelligence Engine</text>
 
   <g opacity="0.9">
     <path d="M 990 150 L 860 82" stroke="url(#edge)" stroke-width="1.2"/>
@@ -100,7 +100,7 @@
   <circle cx="990" cy="150" r="34" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.75"/>
   <circle cx="990" cy="150" r="34" fill="none" stroke="#0D9488" stroke-opacity="0.18" filter="url(#glow)"/>
   <text x="990" y="146" text-anchor="middle" class="center-label">BINA</text>
-  <text x="990" y="162" text-anchor="middle" class="node-label" fill="#0E7490">AI</text>
+  <text x="990" y="162" text-anchor="middle" class="node-label" fill="#0E7490">IE</text>
 
   <g class="pulse pulse-delay">
     <circle cx="1084" cy="72" r="9" fill="none" stroke="#D97706" stroke-opacity="0.55"/>
