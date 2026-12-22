@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Hadi Khanian — AI commerce and platform engineer</title>
+  <title id="title">Hadi Khanian — Lead Engineer, commerce systems and applied AI</title>
   <desc id="desc">A light banner with a network diagram for the Bina Intelligence Engine.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -61,12 +61,12 @@
 
   <rect x="44" y="44" width="3" height="212" rx="1.5" fill="url(#accent)"/>
 
-  <rect x="80" y="48" width="254" height="30" rx="15" fill="#ECFEFF" stroke="#67E8F9"/>
+  <rect x="80" y="48" width="347" height="30" rx="15" fill="#ECFEFF" stroke="#67E8F9"/>
   <circle cx="97" cy="63" r="3" fill="#0D9488"/>
-  <text x="110" y="67" class="eyebrow">AI COMMERCE / PLATFORM</text>
+  <text x="110" y="67" class="eyebrow">COMMERCE SYSTEMS / APPLIED AI</text>
 
   <text x="80" y="148" class="name">Hadi Khanian</text>
-  <text x="82" y="190" class="role">AI commerce and platform engineer</text>
+  <text x="82" y="190" class="role">Lead Engineer · commerce systems and applied AI</text>
   <text x="82" y="224" class="tech">Laravel · Rust · Vue/Inertia · LLM systems</text>
   <circle cx="86" cy="256" r="4" fill="#059669"/>
   <text x="100" y="260" class="note">Tehran · building the Bina Intelligence Engine</text>
