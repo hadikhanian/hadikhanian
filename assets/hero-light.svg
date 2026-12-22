@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Hadi Khanian — AI commerce and platform engineer</title>
+  <desc id="desc">A light banner with a network diagram for the Bina AI Storefront Assistant.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="0.55" stop-color="#F1F5F9"/>
+      <stop offset="1" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <radialGradient id="tealGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0D9488" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#D97706" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#D97706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F766E" stop-opacity="0.08"/>
+      <stop offset="0.45" stop-color="#0F766E" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#B45309" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0D9488"/>
+      <stop offset="1" stop-color="#D97706" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.04"/>
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .eyebrow { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 3px; fill: #0E7490; }
+      .name { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 66px; font-weight: 700; letter-spacing: -2px; fill: #0F172A; }
+      .role { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 21px; font-weight: 500; fill: #334155; }
+      .tech { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 400; fill: #475569; }
+      .note { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 400; fill: #475569; }
+      .node-label { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1.5px; fill: #334155; }
+      .center-label { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 1px; fill: #0F172A; }
+      .pulse { animation: pulse 4.5s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .pulse-delay { animation-delay: 1.6s; }
+      @keyframes pulse {
+        0%, 100% { opacity: 0.55; transform: scale(1); }
+        50% { opacity: 1; transform: scale(1.08); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <circle cx="1010" cy="62" r="250" fill="url(#tealGlow)"/>
+  <circle cx="1140" cy="278" r="210" fill="url(#amberGlow)"/>
+
+  <rect x="44" y="44" width="3" height="212" rx="1.5" fill="url(#accent)"/>
+
+  <rect x="80" y="48" width="254" height="30" rx="15" fill="#ECFEFF" stroke="#67E8F9"/>
+  <circle cx="97" cy="63" r="3" fill="#0D9488"/>
+  <text x="110" y="67" class="eyebrow">AI COMMERCE / PLATFORM</text>
+
+  <text x="80" y="148" class="name">Hadi Khanian</text>
+  <text x="82" y="190" class="role">AI commerce and platform engineer</text>
+  <text x="82" y="224" class="tech">Laravel · Rust · Vue/Inertia · LLM systems</text>
+  <circle cx="86" cy="256" r="4" fill="#059669"/>
+  <text x="100" y="260" class="note">Tehran · building the Bina AI Storefront Assistant</text>
+
+  <g opacity="0.9">
+    <path d="M 990 150 L 860 82" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M 990 150 L 818 150" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M 990 150 L 872 232" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M 990 150 L 1084 72" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M 990 150 L 1136 156" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M 990 150 L 1078 232" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M 990 150 L 990 48" stroke="url(#edge)" stroke-width="1.2"/>
+    <path d="M 990 150 L 990 252" stroke="url(#edge)" stroke-width="1.2"/>
+  </g>
+
+  <g>
+    <circle cx="860" cy="82" r="5" fill="#0D9488"/>
+    <circle cx="860" cy="82" r="12" fill="none" stroke="#0D9488" stroke-opacity="0.22"/>
+    <circle cx="818" cy="150" r="4" fill="#64748B"/>
+    <circle cx="872" cy="232" r="5" fill="#0D9488"/>
+    <circle cx="1084" cy="72" r="4" fill="#D97706"/>
+    <circle cx="1136" cy="156" r="5" fill="#0D9488"/>
+    <circle cx="1078" cy="232" r="4" fill="#64748B"/>
+    <circle cx="990" cy="48" r="4" fill="#0D9488"/>
+    <circle cx="990" cy="252" r="4" fill="#64748B"/>
+  </g>
+
+  <g class="pulse">
+    <circle cx="990" cy="150" r="48" fill="#0D9488" fill-opacity="0.1" stroke="#0D9488" stroke-opacity="0.4"/>
+  </g>
+  <circle cx="990" cy="150" r="34" fill="#FFFFFF" stroke="#0D9488" stroke-opacity="0.75"/>
+  <circle cx="990" cy="150" r="34" fill="none" stroke="#0D9488" stroke-opacity="0.18" filter="url(#glow)"/>
+  <text x="990" y="146" text-anchor="middle" class="center-label">BINA</text>
+  <text x="990" y="162" text-anchor="middle" class="node-label" fill="#0E7490">AI</text>
+
+  <g class="pulse pulse-delay">
+    <circle cx="1084" cy="72" r="9" fill="none" stroke="#D97706" stroke-opacity="0.55"/>
+  </g>
+
+  <text x="812" y="66" text-anchor="middle" class="node-label">RAG</text>
+  <text x="1112" y="52" text-anchor="middle" class="node-label">TOOLS</text>
+  <text x="1112" y="264" text-anchor="middle" class="node-label">VOICE</text>
+  <text x="826" y="264" text-anchor="middle" class="node-label">DATA</text>
+</svg>
